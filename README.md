@@ -37,6 +37,22 @@ Desenvolvo telas, APIs REST, integrações com parceiros e automação de proces
 
 ## 📅 Registro de atividades
 
+### 27/11/2026 a 02/12/2026
+
+**Front-end**
+- Carteira: cards de parceiro em carrossel, cor neutra, logos novos e tabela mais enxuta
+- Cartões de contrato em carrossel, com layout mais enxuto
+- Selo de status no cartão de contratos por parceiro
+- Seletor de parcelas na consulta, disponível para todos os parceiros
+- Card de margem de aumento na consulta, na fileira de margens do topo
+- Cálculo da margem de aumento na consulta
+- Digitação com modo contrato novo, acessado por seta a partir da margem de aumento
+- Contrato novo: bloqueio por tipo, ajuste de textos e correções da revisão final
+- Margem de aumento: correções da revisão final
+
+**RPA**
+- Correção no robô que devolvia dados do atendimento anterior
+
 ### 24/11/2026 a 27/11/2026
 
 **Front-end**
