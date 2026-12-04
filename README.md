@@ -37,6 +37,27 @@ Desenvolvo telas, APIs REST, integrações com parceiros e automação de proces
 
 ## 📅 Registro de atividades
 
+### 02/12/2026 a 04/12/2026
+
+**RPA**
+- Robô de digitação para contrato novo com escolha de condição e anexo de documento, fora do lote do robô
+- Proteção contra proposta duplicada quando a confirmação falha
+
+**Back-end**
+- Mapper e job de contrato novo com anexo obrigatório fora do lote, e rotas do agente para escolha de condição e anexo
+- Print da autorização obrigatório na digitação para contrato de parceiro
+- Portabilidade com refinanciamento, acompanhamento de status e anexo de documento na integração com parceiro
+- Banco de horas: saldo do dia por trecho (entrada com tolerância, almoço e saída), aplicado só sem escala
+- Banco de horas: limite do débito com 2 batidas, saída estimada por trecho e importação ordenando as batidas
+- Sugestão de abono de horas pelo saldo negativo do dia e por previsto menos trabalhado no dia em andamento
+- Script de recálculo de período com conferência do saldo antes de gravar, somando o período inteiro e pulando quem tem escala
+
+**Front-end**
+- Modal de escolha de condição por job e mensagem clara para erro de endereço não localizado
+
+**CI**
+- Testes do lote, de navegador e das telas de consulta atualizados para carrossel horizontal e cartão enxuto, com ajuste de lint
+
 ### 27/11/2026 a 02/12/2026
 
 **Front-end**
