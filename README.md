@@ -37,6 +37,24 @@ Desenvolvo telas, APIs REST, integrações com parceiros e automação de proces
 
 ## 📅 Registro de atividades
 
+### 04/12/2026 a 11/12/2026
+
+**Front-end**
+- Tela de configurações com novo visual
+- Novo campo nos dados pessoais do cadastro de usuários
+- Coluna de oportunidades na aba de reprovados, com ranking de parceiros
+- Aprovação por aba separa parceiros em API, robô e só tabulação, com robôs conforme a aba
+- Coluna de assinatura em contratos exibindo o link de formalização
+- Calculadora de saldo devedor no fluxo de análise
+
+**Back-end**
+- Proposta de portabilidade com refinanciamento via API em integração com parceiro
+- Envio de proposta em segundo plano, com tempo limite definido e bloqueio de envio duplicado
+- Parceiro via API na aba de contratos novos, com trava de contrato novo
+- Margem de aumento no fluxo e aba de contratos novos restrita a um parceiro
+- Ajuste de códigos de operação na conta do cliente e na portabilidade em integração com parceiro
+- Textos de atendimento revisados e novo agente de análise
+
 ### 02/12/2026 a 04/12/2026
 
 **RPA**
