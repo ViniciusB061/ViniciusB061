@@ -1,31 +1,10 @@
-# Vinicius Borges
+<img src="img/topo.svg" width="100%" alt="Vinicius Borges, desenvolvedor full stack em Brasília, Distrito Federal. Mais de 200 commits e mais de 100 arquivos de teste.">
 
-**Desenvolvedor full stack** · JavaScript, Node.js, PostgreSQL e Python  
-📍 Brasília, Distrito Federal
-
-Desenvolvo sistemas para o mercado de crédito consignado: da tela que a equipe usa à API que conversa com o parceiro e ao robô que preenche o portal quando não existe API.
-
-**Mais de 200 commits** na versão principal do sistema · **Mais de 100 arquivos de teste** criados
-
-> Meu código fica em repositórios privados da empresa. Por isso, registro aqui o que entrego a cada semana, sem expor dados nem regras internas.
-
----
+Meu código fica em repositórios privados da empresa. Por isso, registro aqui o que entrego a cada semana, sem expor dados nem regras internas.
 
 ## 🛠️ Tecnologias
 
-**Front-end**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-**Back-end e banco de dados**  
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-
-**Automação (RPA)**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
-
-**Qualidade e ferramentas**  
-![Testes automatizados](https://img.shields.io/badge/Testes%20automatizados-455A64?style=flat-square) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
-
----
+<img src="img/tecnologias.svg" width="100%" alt="Front-end: JavaScript, HTML5, CSS3, Chart.js. Back-end e dados: Node.js, Express, PostgreSQL, OpenAPI. Automação (RPA): Python, Selenium, Puppeteer. Qualidade e ferramentas: testes automatizados, ESLint, Git, GitHub, Claude Code.">
 
 ## 📌 Projetos em destaque
 
