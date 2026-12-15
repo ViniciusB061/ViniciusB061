@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif"><title>Vinicius Borges, desenvolvedor full stack</title>
+<rect width="900" height="330" rx="18" fill="#0f1b2d"/>
+<text x="40" y="84" font-size="50" font-weight="700" fill="#f2f6fb" letter-spacing="-1">Vinicius Borges</text>
+<text x="41" y="122" font-size="25" font-weight="600" fill="#4fd1a5" >Desenvolvedor full stack</text>
+<text x="41" y="163" font-size="18" font-weight="400" fill="#a9bad0" >Sistemas para crédito consignado,</text><text x="41" y="188" font-size="18" font-weight="400" fill="#a9bad0" >da tela ao robô que automatiza o processo.</text>
+<path d="M41 218H530" stroke="#2a3f5c"/>
+<text x="40" y="267" font-size="36" font-weight="700" fill="#f2f6fb" >200+</text><text x="41" y="293" font-size="16" font-weight="400" fill="#a9bad0" >commits</text>
+<text x="190" y="267" font-size="36" font-weight="700" fill="#f2f6fb" >100+</text><text x="191" y="293" font-size="16" font-weight="400" fill="#a9bad0" >arquivos de teste</text>
+<text x="380" y="267" font-size="23" font-weight="600" fill="#f2f6fb" >Brasília</text><text x="380" y="293" font-size="16" font-weight="400" fill="#a9bad0" >Distrito Federal</text>
+<rect x="590" y="31" width="270" height="76" rx="12" fill="#17263c" stroke="#2a3f5c"/>
+<g transform="translate(610 53)" fill="none" stroke="#4fd1a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="2" width="32" height="22" rx="3"/><path d="M10 31h12M16 24v7"/></g><text x="662" y="65" font-size="20" font-weight="600" fill="#f2f6fb" >Tela</text><text x="662" y="88" font-size="15" font-weight="400" fill="#a9bad0" >o que a equipe usa</text>
+<path d="M626 107v20" stroke="#4fd1a5" stroke-width="2.4" stroke-dasharray="4 4"/>
+<rect x="590" y="127" width="270" height="76" rx="12" fill="#17263c" stroke="#2a3f5c"/>
+<g transform="translate(610 149)" fill="none" stroke="#4fd1a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6L1 16l9 10M22 6l9 10-9 10M19 3l-6 26"/></g><text x="662" y="161" font-size="20" font-weight="600" fill="#f2f6fb" >API</text><text x="662" y="184" font-size="15" font-weight="400" fill="#a9bad0" >a conversa com o parceiro</text>
+<path d="M626 203v20" stroke="#4fd1a5" stroke-width="2.4" stroke-dasharray="4 4"/>
+<rect x="590" y="223" width="270" height="76" rx="12" fill="#17263c" stroke="#2a3f5c"/>
+<g transform="translate(610 245)" fill="none" stroke="#4fd1a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="28" height="20" rx="5"/><path d="M16 9V2M11 18v2M21 18v2"/></g><text x="662" y="257" font-size="20" font-weight="600" fill="#f2f6fb" >Robô</text><text x="662" y="280" font-size="15" font-weight="400" fill="#a9bad0" >quando não existe API</text>
+</svg>
