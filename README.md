@@ -1,37 +1,53 @@
-# 👋 Olá, eu sou o Vinicius!
+# Vinicius Borges
 
-💻 **Desenvolvedor full stack**, do front-end ao robô que automatiza o processo.  
-🏦 Trabalho com sistemas para o mercado de **crédito consignado**.
+**Desenvolvedor full stack** · JavaScript, Node.js, PostgreSQL e Python  
+📍 Brasília, Distrito Federal
 
-📍 **Brasília, Distrito Federal**
+Desenvolvo sistemas para o mercado de crédito consignado: da tela que a equipe usa à API que conversa com o parceiro e ao robô que preenche o portal quando não existe API.
 
----
+**Mais de 200 commits** na versão principal do sistema · **Mais de 100 arquivos de teste** criados
 
-## 🧑‍💻 Sobre mim
-
-Desenvolvo telas, APIs REST, integrações com parceiros e automação de processos (RPA). Meu código fica em repositórios privados, então uso este espaço para registrar o que entrego a cada semana.
+> Meu código fica em repositórios privados da empresa. Por isso, registro aqui o que entrego a cada semana, sem expor dados nem regras internas.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias
 
-- 🟨 **JavaScript**
-- 🟧 **HTML** e **CSS**
-- 🟩 **Node.js** e **Express**
-- 🐘 **PostgreSQL**
-- 🐍 **Python** e **Selenium** (RPA)
-- 📊 **Chart.js**
-- 🔧 **Git / GitHub**
+**Front-end**  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+
+**Back-end e banco de dados**  
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+
+**Automação (RPA)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+
+**Qualidade e ferramentas**  
+![Testes automatizados](https://img.shields.io/badge/Testes%20automatizados-455A64?style=flat-square) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
 ---
 
-## 📌 No que eu trabalho
+## 📌 Projetos em destaque
 
-| Área | O que faço | Tecnologias |
-| --- | --- | --- |
-| Front-end | Dashboards e telas responsivas, com tema escuro | JavaScript, HTML, CSS, Chart.js |
-| Back-end | APIs REST e integrações entre sistemas | Node.js, Express, PostgreSQL |
-| RPA | Robôs que automatizam tarefas repetitivas | Python, Selenium |
+### API de integração entre sistemas
+Reúne consultas de fontes diferentes em um único formato de resposta. Usa cache, deduplicação e limite de requisições para evitar consultas repetidas, e tem especificação OpenAPI.  
+`Node.js` `Express` `PostgreSQL` `OpenAPI`
+
+### Robôs de preenchimento de propostas
+Automatizam portais de parceiros que não oferecem API para a operação. Conferem os campos preenchidos, evitam envio em dobro e devolvem o resultado para o sistema.  
+`Python` `Selenium` `Node.js`
+
+### Integrações com parceiros via API
+Simulam, criam e acompanham propostas, com envio em segundo plano, tempo limite e atualização automática de status.  
+`Node.js` `Express` `API REST`
+
+### Dashboard de vendas
+Gráficos e tabelas para acompanhar resultados, com layout responsivo e tema escuro.  
+`JavaScript` `Chart.js` `HTML` `CSS`
+
+### Banco de horas
+Apura o saldo por trecho do dia e recalcula períodos, conferindo os valores antes de gravar.  
+`Node.js` `PostgreSQL` `Testes automatizados`
 
 ---
 
@@ -39,93 +55,97 @@ Desenvolvo telas, APIs REST, integrações com parceiros e automação de proces
 
 ### 04/12/2026 a 11/12/2026
 
-**Front-end**
-- Tela de configurações com novo visual
-- Novo campo nos dados pessoais do cadastro de usuários
-- Coluna de oportunidades na aba de reprovados, com ranking de parceiros
-- Aprovação por aba separa parceiros em API, robô e só tabulação, com robôs conforme a aba
-- Coluna de assinatura em contratos exibindo o link de formalização
-- Calculadora de saldo devedor no fluxo de análise
+Linguagens da semana: JavaScript · Python · HTML · CSS
 
-**Back-end**
-- Proposta de portabilidade com refinanciamento via API em integração com parceiro
-- Envio de proposta em segundo plano, com tempo limite definido e bloqueio de envio duplicado
-- Parceiro via API na aba de contratos novos, com trava de contrato novo
-- Margem de aumento no fluxo e aba de contratos novos restrita a um parceiro
-- Ajuste de códigos de operação na conta do cliente e na portabilidade em integração com parceiro
-- Textos de atendimento revisados e novo agente de análise
+**Envio de propostas por API em segundo plano**  
+Integração que cria a proposta completa no sistema do parceiro, etapa que antes era digitada à mão. O envio roda em segundo plano, com tempo limite e bloqueio de duplicidade.  
+`Node.js` `Express` `PostgreSQL` `JavaScript` `Testes automatizados`
+
+**Robô de digitação para portal sem API**  
+Automação que preenche a proposta no portal do parceiro quando a API não cobre a operação. A pessoa escolhe as condições na tela e o robô devolve o resultado.  
+`Node.js` `Express` `PostgreSQL` `Python` `Selenium` `Puppeteer` `JavaScript` `Testes automatizados`
+
+**Nova chance para propostas reprovadas**  
+Cálculo que avalia cada proposta reprovada nas regras de outros parceiros e mostra na listagem o primeiro que pode aprovar, com filtro no cabeçalho.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `CSS` `Testes automatizados`
+
+**Novo visual da tela de configurações**  
+Tela refeita com opções em cartões, retorno visual imediato e layout adaptado ao celular, nos temas claro e escuro.  
+`JavaScript` `HTML` `CSS`
 
 ### 02/12/2026 a 04/12/2026
 
-**RPA**
-- Robô de digitação para contrato novo com escolha de condição e anexo de documento, fora do lote do robô
-- Proteção contra proposta duplicada quando a confirmação falha
+Linguagens da semana: JavaScript · Python · HTML
 
-**Back-end**
-- Mapper e job de contrato novo com anexo obrigatório fora do lote, e rotas do agente para escolha de condição e anexo
-- Print da autorização obrigatório na digitação para contrato de parceiro
-- Portabilidade com refinanciamento, acompanhamento de status e anexo de documento na integração com parceiro
-- Banco de horas: saldo do dia por trecho (entrada com tolerância, almoço e saída), aplicado só sem escala
-- Banco de horas: limite do débito com 2 batidas, saída estimada por trecho e importação ordenando as batidas
-- Sugestão de abono de horas pelo saldo negativo do dia e por previsto menos trabalhado no dia em andamento
-- Script de recálculo de período com conferência do saldo antes de gravar, somando o período inteiro e pulando quem tem escala
+**Integração de propostas com acompanhamento automático**  
+Criação da proposta pela API do parceiro, com anexo de documentos e tarefa agendada que atualiza o status a cada cinco minutos.  
+`Node.js` `Express` `PostgreSQL` `JavaScript` `Testes automatizados`
 
-**Front-end**
-- Modal de escolha de condição por job e mensagem clara para erro de endereço não localizado
+**Robô para contratos novos**  
+O robô lê as condições disponíveis no portal, espera a escolha na tela e conclui o preenchimento com o documento anexado. Uma falha na confirmação não gera proposta em dobro.  
+`Node.js` `Express` `PostgreSQL` `Python` `Selenium` `Puppeteer` `JavaScript` `Testes automatizados`
 
-**CI**
-- Testes do lote, de navegador e das telas de consulta atualizados para carrossel horizontal e cartão enxuto, com ajuste de lint
+**Banco de horas calculado por trecho**  
+Saldo do dia apurado por entrada, almoço e saída, com tolerância. Inclui script que recalcula períodos e confere o saldo antes de gravar.  
+`Node.js` `PostgreSQL` `Testes automatizados`
+
+<details>
+<summary>Ver semanas anteriores</summary>
 
 ### 27/11/2026 a 02/12/2026
 
-**Front-end**
-- Carteira: cards de parceiro em carrossel, cor neutra, logos novos e tabela mais enxuta
-- Cartões de contrato em carrossel, com layout mais enxuto
-- Selo de status no cartão de contratos por parceiro
-- Seletor de parcelas na consulta, disponível para todos os parceiros
-- Card de margem de aumento na consulta, na fileira de margens do topo
-- Cálculo da margem de aumento na consulta
-- Digitação com modo contrato novo, acessado por seta a partir da margem de aumento
-- Contrato novo: bloqueio por tipo, ajuste de textos e correções da revisão final
-- Margem de aumento: correções da revisão final
+Linguagens da semana: JavaScript · CSS · HTML
 
-**RPA**
-- Correção no robô que devolvia dados do atendimento anterior
+**Cálculo de margem na tela de consulta**  
+A consulta calcula a margem de aumento disponível, mostra o valor em um cartão e leva direto ao preenchimento do contrato novo.  
+`JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Cartões de contrato em carrossel**  
+Cartões e tabelas mais enxutos nas telas de consulta e de carteira, para comparar mais contratos sem rolar a página.  
+`JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Simulação com diferentes quantidades de parcelas**  
+Seletor que recalcula a consulta para todos os parceiros conforme a quantidade de parcelas escolhida.  
+`JavaScript` `HTML` `Testes automatizados`
 
 ### 24/11/2026 a 27/11/2026
 
-**Front-end**
-- Nova coluna com etiqueta colorida de classificação na listagem de contratos do dashboard
-- Cartões de consulta compactos, com carrossel vertical
-- Cartão por contrato com separação entre aprovados e reprovados
-- Seleção da instituição no cartão de consulta para montar a proposta
-- Correção de quebra de linha em valores longos no cartão, que antes eram cortados
+Linguagens da semana: JavaScript · CSS · HTML
 
-**Back-end**
-- Desenho, plano e funções puras para identificar a classificação da proposta e montar seu cabeçalho
-- Cabeçalho e dados de identificação revisados na proposta em PDF e em imagem
-- Preservação, nos dados em JSON da proposta calculada, de campo usado na geração da imagem
-- Cálculo do cartão por contrato baseado na tabela vigente
-- Ajustes nos fluxos de simulação das integrações com parceiros
+**Comparação de parceiros por contrato**  
+Cada contrato ganhou um cartão que separa os parceiros aprovados dos reprovados. A proposta é montada a partir do parceiro escolhido.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
 
-**Testes**
-- Cobertura de testes para o dashboard
+**Proposta em PDF e imagem com identificação do cliente**  
+Cabeçalho gerado por funções puras e testadas, com o mesmo resultado no PDF e na imagem.  
+`Node.js` `Puppeteer` `JavaScript` `Testes automatizados`
 
-### 17 a 24/11/2026
+**Classificação de contratos no dashboard**  
+Nova coluna com etiqueta colorida que identifica o tipo de cada contrato na listagem.  
+`Node.js` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
 
-**Front-end**
-- Dashboard de vendas refeito: layout responsivo, tema escuro, gráficos de linha e rosca em Chart.js, tabela com cabeçalho fixo e rolagem interna
-- Histórico das últimas consultas em três telas
+### 17/11/2026 a 24/11/2026
 
-**Back-end**
-- API REST para integração entre sistemas: cache, deduplicação de requisições e limite de uso
-- Especificação OpenAPI e guia de instalação da API
-- Migração de uma integração legada para a API de outro parceiro
-- Busca extraída para um serviço reutilizável, com testes de caracterização antes do refactor
+Linguagens da semana: JavaScript · Python · HTML · CSS
 
-**RPA (Python)**
-- Cinco versões do agente publicadas, incluindo um robô novo
-- Conferência dos campos preenchidos e bloqueio de casos não permitidos
+**API REST para integração entre sistemas**  
+API que entrega consultas de fontes diferentes em um formato único, com cache, deduplicação e limite de requisições. Acompanha especificação OpenAPI e guia de instalação.  
+`Node.js` `Express` `PostgreSQL` `OpenAPI` `Testes automatizados`
 
-**CI**
-- Correção dos erros de lint que quebravam o pipeline da `main`
+**Dashboard de vendas refeito**  
+Novo layout com gráficos de linha e de rosca e tabela com rolagem interna.  
+`JavaScript` `HTML` `CSS` `Chart.js`
+
+**Refatoração protegida por testes**  
+Busca extraída de uma rota para um serviço reutilizável. Testes de caracterização escritos antes garantiram que a resposta da tela não mudasse.  
+`Node.js` `Express` `PostgreSQL` `Testes automatizados`
+
+**Novo robô de preenchimento**  
+Automação para mais um tipo de proposta, com conferência dos campos preenchidos e bloqueio dos casos não permitidos.  
+`Node.js` `PostgreSQL` `Python` `Selenium` `JavaScript` `Testes automatizados`
+
+**Substituição de integração legada**  
+Integração antiga trocada pela API de outra plataforma, com um cliente HTTP único reaproveitado por duas integrações.  
+`Node.js` `Express` `PostgreSQL` `JavaScript` `Testes automatizados`
+
+</details>
