@@ -4,7 +4,7 @@ Meu código fica em repositórios privados da empresa. Por isso, registro aqui o
 
 ## 🛠️ Tecnologias
 
-<img src="img/tecnologias.svg" width="100%" alt="Front-end: JavaScript, HTML5, CSS3, Chart.js. Back-end e dados: Node.js, Express, PostgreSQL, OpenAPI. Automação (RPA): Python, Selenium, Puppeteer. Qualidade e ferramentas: testes automatizados, ESLint, Git, GitHub, Claude Code.">
+<img src="img/tecnologias.svg" width="100%" alt="Front-end: JavaScript, HTML5, CSS3, Chart.js. Back-end e dados: Node.js, Express, PostgreSQL, OpenAPI. Automação (RPA): Python, Selenium, Puppeteer. Qualidade e ferramentas: testes automatizados, ESLint, Git, GitHub.">
 
 ## 📌 Projetos em destaque
 
