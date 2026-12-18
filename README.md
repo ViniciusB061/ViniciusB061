@@ -32,6 +32,30 @@ Apura o saldo por trecho do dia e recalcula períodos, conferindo os valores ant
 
 ## 📅 Registro de atividades
 
+### 11/12/2026 a 18/12/2026
+
+Linguagens da semana: JavaScript · HTML · CSS
+
+**Tela de digitação de propostas por API com dois parceiros**  
+Tela que reúne dados do cliente, simulação, escolha da condição e envio da proposta por API. Rascunhos podem ser retomados e uma trava evita proposta em duplicidade entre os parceiros.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Robô de atualização de status de portabilidades**  
+Robô baixa o relatório do portal em horários fixos, cruza as propostas por identificador e atualiza os status. Histórico de execuções com exportação de planilha.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Envio de documentos em PDF para integração com parceiro**  
+Imagens de documentos são convertidas em PDF de uma página e enviadas em base64 sem prefixo, após conferir o tipo do arquivo pelos bytes e bloquear formatos não aceitos.  
+`Node.js` `Express` `PostgreSQL` `Testes automatizados`
+
+**Validação prévia de endereço e cálculo automático mais completo**  
+Barra o envio quando falta o número do endereço, pedindo o dado antes. No cálculo automático, a recusa por limite deixa de encerrar o processo e as demais tabelas continuam sendo testadas.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `Testes automatizados`
+
+**Dashboard com filtro e métricas por categoria de produto**  
+Seletor de categoria filtra cards, tabela, métricas e exportação. Métricas podem ser calculadas sobre uma categoria e duplicadas, com suporte no backend.  
+`Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
 ### 04/12/2026 a 11/12/2026
 
 Linguagens da semana: JavaScript · Python · HTML · CSS
@@ -52,6 +76,9 @@ Cálculo que avalia cada proposta reprovada nas regras de outros parceiros e mos
 Tela refeita com opções em cartões, retorno visual imediato e layout adaptado ao celular, nos temas claro e escuro.  
 `JavaScript` `HTML` `CSS`
 
+<details>
+<summary>Ver semanas anteriores</summary>
+
 ### 02/12/2026 a 04/12/2026
 
 Linguagens da semana: JavaScript · Python · HTML
@@ -67,9 +94,6 @@ O robô lê as condições disponíveis no portal, espera a escolha na tela e co
 **Banco de horas calculado por trecho**  
 Saldo do dia apurado por entrada, almoço e saída, com tolerância. Inclui script que recalcula períodos e confere o saldo antes de gravar.  
 `Node.js` `PostgreSQL` `Testes automatizados`
-
-<details>
-<summary>Ver semanas anteriores</summary>
 
 ### 27/11/2026 a 02/12/2026
 
