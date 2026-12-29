@@ -1,0 +1,3 @@
+# Mantem a mesma quebra de linha em qualquer sistema
+*.md text eol=lf
+*.svg text eol=lf
