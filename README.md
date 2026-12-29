@@ -1,10 +1,10 @@
-<img src="img/topo.svg" width="100%" alt="Vinicius Borges, desenvolvedor full stack em Brasília, Distrito Federal. Mais de 200 commits e mais de 100 arquivos de teste.">
+<img src="img/topo.svg" width="100%" alt="Vinicius Borges, desenvolvedor full stack em Brasília. 270+ commits, 190+ arquivos de teste e 7 registros semanais.">
 
 Meu código fica em repositórios privados da empresa. Por isso, registro aqui o que entrego a cada semana, sem expor dados nem regras internas.
 
 ## 🛠️ Tecnologias
 
-<img src="img/tecnologias.svg" width="100%" alt="Front-end: JavaScript, HTML5, CSS3, Chart.js. Back-end e dados: Node.js, Express, PostgreSQL, OpenAPI. Automação (RPA): Python, Selenium, Puppeteer. Qualidade e ferramentas: testes automatizados, ESLint, Git, GitHub.">
+<img src="img/tecnologias.svg" width="100%" alt="Front-end: JavaScript, HTML5, CSS3, Chart.js. Back-end: Node.js, Express, Socket.IO, OpenAPI. Dados: PostgreSQL. Robôs: Python, Selenium, Puppeteer. Qualidade: testes automatizados, ESLint, Git, GitHub.">
 
 ## 📌 Projetos em destaque
 
