@@ -32,6 +32,30 @@ Apura o saldo por trecho do dia e recalcula períodos, conferindo os valores ant
 
 ## 📅 Registro de atividades
 
+### 18/12/2026 a 29/12/2026
+
+Linguagens da semana: JavaScript · HTML · CSS
+
+**Robô para obter e enviar links de formalização**  
+Automação de navegador que busca e envia links pendentes e os grava no contrato. Registra cada tentativa antes do envio para evitar mensagem repetida e tem limite de tempo e parada de emergência.  
+`Node.js` `PostgreSQL` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Previsão de retorno em dias úteis com avisos diários**  
+A previsão contava dias corridos e era refeita a cada webhook. Passa a contar dias úteis e feriados desde a entrada, mostra o andamento no painel, avisa responsáveis uma vez por dia e emite eventos.  
+`Node.js` `Express` `PostgreSQL` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Novo status de reprovação no fluxo de contratos**  
+Status final criado no banco de dados, no backend e nas telas, com janela própria para registrar a reprovação, indicador no painel fora da produção total e bloqueio de transições indevidas.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `HTML` `CSS` `Testes automatizados`
+
+**Cálculo de refinanciamento para novas integrações**  
+A janela de cálculo ganha duas opções que usam a média ponderada de cada contrato em vez de tabela fixa, conferem as condições por faixa de parcelas e registram o motivo do resultado.  
+`Node.js` `PostgreSQL` `JavaScript` `HTML` `Testes automatizados`
+
+**Tratamento de recusas no envio de contratos a parceiros**  
+Dados ausentes passam a ser pedidos ou preenchidos antes do envio, e um retorno antes tratado como erro genérico ganha situação própria, com orientação na tela em vez de novo link.  
+`Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `Testes automatizados`
+
 ### 11/12/2026 a 18/12/2026
 
 Linguagens da semana: JavaScript · HTML · CSS
@@ -56,6 +80,9 @@ Barra o envio quando falta o número do endereço, pedindo o dado antes. No cál
 Seletor de categoria filtra cards, tabela, métricas e exportação. Métricas podem ser calculadas sobre uma categoria e duplicadas, com suporte no backend.  
 `Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Testes automatizados`
 
+<details>
+<summary>Ver semanas anteriores</summary>
+
 ### 04/12/2026 a 11/12/2026
 
 Linguagens da semana: JavaScript · Python · HTML · CSS
@@ -75,9 +102,6 @@ Cálculo que avalia cada proposta reprovada nas regras de outros parceiros e mos
 **Novo visual da tela de configurações**  
 Tela refeita com opções em cartões, retorno visual imediato e layout adaptado ao celular, nos temas claro e escuro.  
 `JavaScript` `HTML` `CSS`
-
-<details>
-<summary>Ver semanas anteriores</summary>
 
 ### 02/12/2026 a 04/12/2026
 
