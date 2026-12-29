@@ -8,26 +8,53 @@ Meu código fica em repositórios privados da empresa. Por isso, registro aqui o
 
 ## 📌 Projetos em destaque
 
-### API de integração entre sistemas
-Reúne consultas de fontes diferentes em um único formato de resposta. Usa cache, deduplicação e limite de requisições para evitar consultas repetidas, e tem especificação OpenAPI.  
+### 🔗 API de integração entre sistemas
+
+Consulta várias fontes e devolve tudo em um só formato.
+
+- Usa cache e deduplicação para não repetir consultas
+- Limita a quantidade de requisições
+- Tem especificação OpenAPI
+
 `Node.js` `Express` `PostgreSQL` `OpenAPI`
 
-### Robôs de preenchimento de propostas
-Automatizam portais de parceiros que não oferecem API para a operação. Conferem os campos preenchidos, evitam envio em dobro e devolvem o resultado para o sistema.  
+### 🤖 Robôs de preenchimento de propostas
+
+Preenchem propostas nos portais de parceiros que não oferecem API para a operação.
+
+- Conferem os campos preenchidos
+- Evitam envio em dobro
+- Devolvem o resultado para o sistema
+
 `Python` `Selenium` `Node.js`
 
 📖 [Ler o estudo de caso](estudos/robos-de-preenchimento.md)
 
-### Integrações com parceiros via API
-Simulam, criam e acompanham propostas, com envio em segundo plano, tempo limite e atualização automática de status.  
+### 🤝 Integrações com parceiros via API
+
+Simulam, criam e acompanham propostas direto pelo sistema.
+
+- Enviam em segundo plano, com tempo limite
+- Atualizam o status automaticamente
+
 `Node.js` `Express` `API REST`
 
-### Dashboard de vendas
-Gráficos e tabelas para acompanhar resultados, com layout responsivo e tema escuro.  
+### 📊 Dashboard de vendas
+
+Reúne os resultados de vendas em gráficos e tabelas.
+
+- Layout responsivo
+- Tema escuro
+
 `JavaScript` `Chart.js` `HTML` `CSS`
 
-### Banco de horas
-Apura o saldo por trecho do dia e recalcula períodos, conferindo os valores antes de gravar.  
+### ⏱️ Banco de horas
+
+Calcula o saldo de horas por trecho do dia.
+
+- Recalcula períodos
+- Confere os valores antes de gravar
+
 `Node.js` `PostgreSQL` `Testes automatizados`
 
 ---
