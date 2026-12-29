@@ -16,6 +16,8 @@ Reúne consultas de fontes diferentes em um único formato de resposta. Usa cach
 Automatizam portais de parceiros que não oferecem API para a operação. Conferem os campos preenchidos, evitam envio em dobro e devolvem o resultado para o sistema.  
 `Python` `Selenium` `Node.js`
 
+📖 [Ler o estudo de caso](estudos/robos-de-preenchimento.md)
+
 ### Integrações com parceiros via API
 Simulam, criam e acompanham propostas, com envio em segundo plano, tempo limite e atualização automática de status.  
 `Node.js` `Express` `API REST`
