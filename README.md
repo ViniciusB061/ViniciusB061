@@ -1,4 +1,4 @@
-<img src="img/topo.svg" width="100%" alt="Vinicius Borges, desenvolvedor full stack em Brasília. 270+ commits, 190+ arquivos de teste e 7 registros semanais.">
+<img src="img/topo.svg" width="100%" alt="Vinicius Borges, desenvolvedor full stack em Brasília. 270+ commits, 190+ arquivos de teste e 8 registros semanais.">
 
 Meu código fica em repositórios privados da empresa. Por isso, registro aqui o que entrego a cada semana, sem expor dados nem regras internas.
 
@@ -61,6 +61,14 @@ Calcula o saldo de horas por trecho do dia.
 
 ## 📅 Registro de atividades
 
+### 29/12/2026 a 01/01/2027
+
+Linguagens da semana: JavaScript
+
+**Correção de bloqueio indevido na validação antes da digitação**  
+Ajuste em validação que barrava propostas válidas por exigir um cadastro específico inexistente. A regra passa a aceitar o cadastro geral e mantém o bloqueio dos casos não permitidos.  
+`JavaScript` `Testes automatizados`
+
 ### 18/12/2026 a 29/12/2026
 
 Linguagens da semana: JavaScript · HTML · CSS
@@ -85,6 +93,9 @@ A janela de cálculo ganha duas opções que usam a média ponderada de cada con
 Dados ausentes passam a ser pedidos ou preenchidos antes do envio, e um retorno antes tratado como erro genérico ganha situação própria, com orientação na tela em vez de novo link.  
 `Node.js` `Express` `PostgreSQL` `Puppeteer` `JavaScript` `Testes automatizados`
 
+<details>
+<summary>Ver semanas anteriores</summary>
+
 ### 11/12/2026 a 18/12/2026
 
 Linguagens da semana: JavaScript · HTML · CSS
@@ -108,9 +119,6 @@ Barra o envio quando falta o número do endereço, pedindo o dado antes. No cál
 **Dashboard com filtro e métricas por categoria de produto**  
 Seletor de categoria filtra cards, tabela, métricas e exportação. Métricas podem ser calculadas sobre uma categoria e duplicadas, com suporte no backend.  
 `Node.js` `PostgreSQL` `JavaScript` `HTML` `CSS` `Testes automatizados`
-
-<details>
-<summary>Ver semanas anteriores</summary>
 
 ### 04/12/2026 a 11/12/2026
 
